@@ -1,0 +1,33 @@
+{
+  "BTC-Alpha": {
+    "n": 3670,
+    "positive_edges": 22639,
+    "zero_incoming_fraction": 0.013079019073569483,
+    "mean_normalized_incoming_column_sum": 0.9869209809264305,
+    "denominator_cap_tightness_prediction": 0.9956403269754768,
+    "bound_fraction_lambda_0_5": 0.9925988364040162,
+    "median_qG_lambda_0_5": 0.00017155537050264123,
+    "pd_gain_BpropN_minus_B4": 0.1058755605890642
+  },
+  "BTC-OTC": {
+    "n": 5551,
+    "positive_edges": 32007,
+    "zero_incoming_fraction": 0.013150783642586922,
+    "mean_normalized_incoming_column_sum": 0.9868492163574131,
+    "denominator_cap_tightness_prediction": 0.9956164054524711,
+    "bound_fraction_lambda_0_5": 0.9901702600858772,
+    "median_qG_lambda_0_5": 0.00011916444585829095,
+    "pd_gain_BpropN_minus_B4": 0.11117922343991286
+  },
+  "Wiki-RfA": {
+    "n": 9955,
+    "positive_edges": 139245,
+    "zero_incoming_fraction": 0.6996484178804621,
+    "mean_normalized_incoming_column_sum": 0.30035158211953794,
+    "denominator_cap_tightness_prediction": 0.7667838607065126,
+    "bound_fraction_lambda_0_5": 0.7666472198792613,
+    "median_qG_lambda_0_5": 8.595578566020928e-05,
+    "pd_gain_BpropN_minus_B4": 0.1412614081470881
+  },
+  "diversion_sign_agreement": 1.0
+}

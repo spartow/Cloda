@@ -1,0 +1,23 @@
+{
+  "parameters": {
+    "p0": 0.1,
+    "B": 4,
+    "alpha": 2.0,
+    "eta": 0.15,
+    "N": 20,
+    "coalition_size": 3,
+    "nonmember_suspicion": 0.15,
+    "lambda_prop": 0.5,
+    "epochs": 6000,
+    "burn_in": 1000,
+    "seeds": 30,
+    "graph_draws": 20
+  },
+  "mean_structural_bound_fraction_at_lambda_0_5": 0.9096589821045425,
+  "directed_diversion_sign_agreement": 1.0,
+  "trust_variance_eta_0_15": 0.019937650245018094,
+  "trust_variance_eta_0_85": 0.18285412412959456,
+  "required_qmin_R_0_25": 0.044557207795633214,
+  "required_qmin_R_0_40": 0.09639799639015523,
+  "required_qmin_R_0_55": 0.1591035847462855
+}
